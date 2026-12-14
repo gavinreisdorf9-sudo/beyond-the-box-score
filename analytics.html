@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond the Box Score | Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a class="logo" href="index.html">BEYOND THE BOX SCORE</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="analytics.html">Analytics</a>
+                <a href="comparison.html">Player Comparison</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Basketball Analytics</h1>
+        <p>A deeper look at the statistics behind the game.</p>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h2>Why Advanced Statistics Matter</h2>
+
+        <p>Two players can average the same number of points
+        but have completely different impacts on the game.
+        Advanced statistics help us understand how efficiently
+        players score, create opportunities, and help their
+        teams win.</p>
+    </section>
+
+    <!-- Shooting Statistics -->
+    <section class="statistics">
+        <h2>Shooting and Playmaking</h2>
+
+        <div class="cards">
+
+            <div class="stat-card">
+                <h3>FG%</h3>
+                <h4>Field Goal Percentage</h4>
+                <p>Measures the percentage of shots a player
+                makes from the field.</p>
+                <p><strong>Formula:</strong> FGM / FGA × 100</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>eFG%</h3>
+                <h4>Effective Field Goal Percentage</h4>
+                <p>Accounts for three-pointers being worth
+                more than two-pointers.</p>
+                <p><strong>Formula:</strong>
+                (FGM + 0.5 × 3PM) / FGA × 100</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>TS%</h3>
+                <h4>True Shooting Percentage</h4>
+                <p>Measures scoring efficiency by including
+                two-pointers, three-pointers, and free throws.</p>
+                <p><strong>Formula:</strong>
+                PTS / (2 × (FGA + 0.44 × FTA)) × 100</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>AST/TO</h3>
+                <h4>Assist-to-Turnover Ratio</h4>
+                <p>Compares how often a player records
+                an assist to how often they turn the ball over.</p>
+                <p><strong>Formula:</strong> AST / TO</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Example -->
+    <section class="intro">
+        <h2>Putting the Numbers into Perspective</h2>
+
+        <p>Imagine two players who both score 20 points.
+        One takes 12 field goal attempts while the other takes
+        20, with neither attempting a free throw.
+        Although both scored the same amount, the first
+        player scored more efficiently.</p>
+
+        <p>This is why looking at points alone does not
+        always tell us who had the better performance.</p>
+
+        <p>Source: <a href="https://www.nba.com/stats/help/glossary">
+        NBA Statistics Glossary</a></p>
+
+        <a class="button" href="comparison.html">Compare Players</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Beyond the Box Score | Gavin Reisdorf | 2026</p>
+    </footer>
+
+</body>
+</html>

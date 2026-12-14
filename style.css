@@ -1,0 +1,200 @@
+/* General Styling */
+body {
+    margin: 0;
+    background-color: #f4f4f0;
+    color: #101c30;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Navigation */
+header {
+    background-color: #101c30;
+    padding: 20px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #f5a34a;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+.nav-links a:hover {
+    color: #f5a34a;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #101c30;
+    color: white;
+    text-align: center;
+    padding: 100px 5%;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #f5a34a;
+    color: #101c30;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #ffd099;
+}
+
+/* Introduction */
+.intro {
+    max-width: 800px;
+    margin: auto;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+.intro p {
+    font-size: 18px;
+}
+
+/* Statistics Section */
+.statistics {
+    padding: 40px 5% 60px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background-color: white;
+    flex-grow: 1;
+    width: 220px;
+    margin: 12px;
+    padding: 30px;
+    border-top: 5px solid #f5a34a;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+    font-size: 24px;
+}
+
+/* Footer */
+footer {
+    background-color: #101c30;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        width: auto;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
+/* Homepage Background Image */
+.home-hero {
+    background-image: url("images/court.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    background-color: rgba(16, 28, 48, 0.8);
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 5px;
+}
+/* Interactive Comparison Buttons */
+button.button {
+    border: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Comparison Result */
+#result {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 5px;
+    border-left: 5px solid #f5a34a;
+}
